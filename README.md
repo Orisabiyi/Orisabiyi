@@ -3,9 +3,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/orisabiyi)
 [![Twitter](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/DevOrisabiyi)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@Orisabiyidavid)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://orisabiyi-lab.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://orisabyi.com)
 
-Full-stack engineer from Lagos 🇳🇬. I like to understand how things work, break them apart, and build something better
+Full-stack Software Engineer from Lagos 🇳🇬. I like to understand how things work, break them apart, and build something better
 
 I get genuinely excited about the gap between what software *can* do and what people are actually using it for. That gap is where I spend most of my time.
 
